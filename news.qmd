@@ -13,7 +13,7 @@ lightbox: true
 
 ### Melanesia is now on the dendrometer map
 
-The manual band dendrometers installed on trees in the MELANOBS [permanent plots](plots.qmd) are now part of the [Global Dendrometer Network](https://globaldendro.org), which connects researchers who monitor tree growth with dendrometers around the world. Melanesia now appears on the network's global map, with dendrometers in Fiji, New Caledonia, the Solomon Islands and Vanuatu (map: Global Dendrometer Network, November 2026).
+The manual band dendrometers installed on trees in the MELANOBS [permanent plots](plots.qmd) are now part of the [Global Dendrometer Network](https://globaldendro.org), which connects researchers who monitor tree growth with dendrometers around the world. Map: Global Dendrometer Network, November 2026.
 :::
 :::
 
