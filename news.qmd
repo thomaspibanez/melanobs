@@ -6,6 +6,18 @@ lightbox: true
 <!-- To add an item, copy a block below and paste it at the top of the list (newest first). The photo line is optional. -->
 
 ::: {.news-item}
+![](images/cezy-resurvey-2026.jpg){fig-alt="Two people in the forest next to a large tree with long surface roots, one of them holding a field sheet."}
+
+::: {.news-text}
+[December 2026]{.news-date}
+
+### Second resurvey of the Cëzy plot
+
+The MELANOBS team completed the second resurvey of the [Cëzy plot](plots/cezy.qmd), two years after it was set up. A new tree species entered the inventory.
+:::
+:::
+
+::: {.news-item}
 ![](images/pcnc11-2026.jpg){fig-alt="Thomas Ibanez speaking in a conference hall in front of a large screen showing the MELANOBS title slide."}
 
 ::: {.news-text}
