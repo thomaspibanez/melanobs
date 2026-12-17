@@ -49,6 +49,8 @@ img.partners-photo { border-radius: 4px; }
 .news-item .quarto-figure { flex: 0 0 220px; margin: 0; }
 .news-item figure, .news-item figure p { margin: 0; }
 .news-item img { width: 220px; height: 150px; object-fit: cover; border-radius: 4px; }
+// Maps are shown whole rather than cropped
+.news-item img.news-map { object-fit: contain; background: #fcfcfb; }
 .news-text { flex: 1; }
 .news-text h3 { margin-top: 0.15rem; font-size: 1.25rem; }
 .news-text p { margin-bottom: 0.4rem; }
